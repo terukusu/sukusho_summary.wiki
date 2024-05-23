@@ -21,7 +21,13 @@
 - スーパーナチュラルサウンド
 
 ### 購入
+<!-- 「かごへ入れる」 ボタン画像 -->
+<!--
 <img src="https://github.com/terukusu/sukusho_summary/assets/205033/94165025-c907-4ffb-a2a4-33654acf2650" width="200px" />
+-->
+
+<!-- 「在庫なし」 ボタン画像 -->
+<img src="https://github.com/terukusu/sukusho_summary/assets/205033/e0a97860-d734-4da9-8bdb-709ed67eb680" width="200px" />
 
 ### 配送と返品
 - 配送: 通常3-5営業日以内に発送
