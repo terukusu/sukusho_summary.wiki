@@ -2,7 +2,7 @@
 
 ## 商品名: 高品質釣り道具
 
-![ヘッドフォン画像](https://example.com/headphone.jpg)
+<img src="https://github.com/terukusu/sukusho_summary/assets/205033/9ab01313-5b62-4d84-8f88-fc3a9bb56d35" width="400px" />
 
 ### 価格: ¥12,800
 
@@ -21,11 +21,8 @@
 - ワイヤレス接続
 - 長時間バッテリー持続（20時間再生）
 
-### 購入方法
-1. 商品をカートに追加
-2. 購入手続きを進める
-3. 支払い情報を入力
-4. 注文確認メールを受け取る
+### 購入
+<img src="https://github.com/terukusu/sukusho_summary/assets/205033/94165025-c907-4ffb-a2a4-33654acf2650" width="400px" />
 
 ### 配送と返品
 - 配送: 通常3-5営業日以内に発送
